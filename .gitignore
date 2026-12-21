@@ -1,0 +1,7 @@
+# terraform/.terraform/***/.terraform/*
+.terraform/
+*.tfvars
+*.log
+*.tfstate
+*.tfstate.*
+env.ps1.example
